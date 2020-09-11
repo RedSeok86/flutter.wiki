@@ -10,5 +10,4 @@ highlightColor: Colors.transparent,
 
 ``
 splashColor: Colors.transparent,
-
 ``
